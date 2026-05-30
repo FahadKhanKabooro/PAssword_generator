@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+    135deg,
+    #ff6b6b,
+    #ff9f43,
+    #feca57,
+    #48dbfb,
+    #5f27cd
+  );
+  background-size: 400% 400%;
+  animation: gradientMove 10s infinite alternate;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: left;
+  }
+  100% {
+    background-position: right;
+  }
+}
+
+.container {
+  width: 400px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.password-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.password-box input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.password-box button {
+  border: none;
+  padding: 12px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #ff4757;
+  color: white;
+  font-weight: bold;
+}
+
+.options {
+  margin-bottom: 20px;
+}
+
+.options label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.options input {
+  width: 80px;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  text-align: center;
+}
+
+#generateBtn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: linear-gradient(45deg, #ff9f43, #ff6b6b, #5f27cd);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#generateBtn:hover {
+  transform: scale(1.03);
+}
+
+#message {
+  margin-top: 15px;
+  font-weight: bold;
+}
